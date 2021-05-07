@@ -5,7 +5,7 @@ Created blank background for ease of viewing while testing.
 Created Player to test movement. Initially planned on having movement system similar to Darkwood with a WASD control system but decided against it, instead having the player move in a straight line to an area clicked on by the player.
 Implemented movement code for player.
 Attached a Circle Collider 2D to the player.
-Attached a Physics 2D Raycaster to the Player.
+Attached a Physics 2D Raycaster to the Player for use for player sight.
 
 
 
